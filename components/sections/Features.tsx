@@ -133,7 +133,7 @@ export function Features() {
             </span>
           </h2>
           <p className="mt-5 text-lg leading-8 text-zinc-500 dark:text-zinc-400">
-            From deployment to analytics, SaaSify gives you the full stack
+            From deployment to analytics, SaaSfolio gives you the full stack
             without the operational complexity.
           </p>
         </motion.div>

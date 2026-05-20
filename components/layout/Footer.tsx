@@ -76,11 +76,11 @@ export function Footer() {
         >
           {/* Brand */}
           <motion.div variants={fadeUp} className="lg:col-span-1">
-            <Link href="#home" className="inline-flex items-center gap-2.5" aria-label="SaaSify home">
+            <Link href="#home" className="inline-flex items-center gap-2.5" aria-label="SaaSfolio home">
               <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 to-violet-600 shadow-sm">
                 <Zap size={14} className="text-white" />
               </span>
-              <span className="text-[17px] font-black tracking-tight text-zinc-900 dark:text-white">SaaSify</span>
+              <span className="text-[17px] font-black tracking-tight text-zinc-900 dark:text-white">SaaSfolio</span>
             </Link>
             <p className="mt-4 max-w-[200px] text-sm leading-6 text-zinc-500 dark:text-zinc-400">
               The all-in-one platform to build, launch, and scale your SaaS.
@@ -126,7 +126,7 @@ export function Footer() {
           transition={{ duration: 0.5 }}
         >
           <p className="text-sm text-zinc-400 dark:text-zinc-500">
-            © {year} SaaSify, Inc. All rights reserved.
+            © {year} SaaSfolio, Inc. All rights reserved.
           </p>
 
           <div className="flex items-center gap-4">

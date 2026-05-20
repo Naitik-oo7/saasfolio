@@ -23,12 +23,12 @@ const accentPresets = ["#4f46e5", "#06b6d4", "#f97316", "#22c55e", "#ec4899"];
 export default function AdminSettingsPage() {
   const { register, handleSubmit, setValue, control } = useForm<SettingsValues>({
     defaultValues: {
-      siteName: "SaaSify",
+      siteName: "SaaSfolio",
       tagline: "Grow your SaaS faster",
       logo: "/logo.svg",
-      twitter: "https://twitter.com/saasify",
-      linkedin: "https://linkedin.com/company/saasify",
-      github: "https://github.com/saasify",
+      twitter: "https://twitter.com/saasfolio",
+      linkedin: "https://linkedin.com/company/saasfolio",
+      github: "https://github.com/saasfolio",
       email: "admin@demo.com",
       phone: "+1 555 200 445",
       address: "221B Cloud Street",

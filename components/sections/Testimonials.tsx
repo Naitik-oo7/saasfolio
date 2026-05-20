@@ -111,7 +111,7 @@ export function Testimonials() {
             </span>
           </h2>
           <p className="mt-5 text-lg leading-8 text-zinc-400">
-            Don&apos;t take our word for it — here&apos;s what teams building with SaaSify have to say.
+            Don&apos;t take our word for it — here&apos;s what teams building with SaaSfolio have to say.
           </p>
         </motion.div>
 

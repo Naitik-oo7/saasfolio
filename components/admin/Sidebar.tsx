@@ -55,7 +55,7 @@ export function Sidebar({ isOpen, onClose, onLogout }: SidebarProps) {
             <Zap size={16} className="text-white" />
           </div>
           <div>
-            <p className="text-sm font-black text-neutral-900 dark:text-neutral-100">SaaSify</p>
+            <p className="text-sm font-black text-neutral-900 dark:text-neutral-100">SaaSfolio</p>
             <p className="text-[10px] font-medium text-neutral-400 dark:text-neutral-500">Admin Panel</p>
           </div>
         </Link>

@@ -65,7 +65,7 @@ export async function POST(request: Request) {
     </div>
     <div style="padding:16px 32px;background:#f9fafb;border-top:1px solid #f3f4f6;">
       <p style="margin:0;color:#9ca3af;font-size:12px;text-align:center;">
-        Sent via SaaSify contact form
+        Sent via SaaSfolio contact form
       </p>
     </div>
   </div>

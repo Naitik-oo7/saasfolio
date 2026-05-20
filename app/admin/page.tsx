@@ -93,7 +93,7 @@ export default function AdminDashboardPage() {
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
           <h2 className="text-xl font-bold text-neutral-900 dark:text-white">Good morning, Admin 👋</h2>
-          <p className="mt-0.5 text-sm text-neutral-500 dark:text-neutral-400">Here's what's happening with SaaSify today.</p>
+          <p className="mt-0.5 text-sm text-neutral-500 dark:text-neutral-400">Here's what's happening with SaaSfolio today.</p>
         </div>
         <Link
           href="/admin/blog/new"

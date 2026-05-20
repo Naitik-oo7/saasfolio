@@ -80,7 +80,7 @@ export default function AdminLoginPage() {
               <Zap size={24} className="text-white" />
             </motion.div>
             <div>
-              <h1 className="text-2xl font-black text-white">SaaSify Admin</h1>
+              <h1 className="text-2xl font-black text-white">SaaSfolio Admin</h1>
               <p className="mt-1 text-sm text-zinc-400">Sign in to your dashboard</p>
             </div>
           </div>
@@ -165,7 +165,7 @@ export default function AdminLoginPage() {
 
         {/* Back link */}
         <p className="mt-5 text-center text-xs text-zinc-600">
-          <a href="/" className="hover:text-zinc-400 transition-colors">← Back to SaaSify</a>
+          <a href="/" className="hover:text-zinc-400 transition-colors">← Back to SaaSfolio</a>
         </p>
       </motion.div>
     </div>

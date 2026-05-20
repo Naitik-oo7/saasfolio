@@ -47,8 +47,8 @@ const BENEFITS = [
       </svg>
     ),
     title: "Email us directly",
-    desc: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "hello@saasify.com",
-    link: `mailto:${process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "hello@saasify.com"}`,
+    desc: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "hello@saasfolio.com",
+    link: `mailto:${process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "hello@saasfolio.com"}`,
   },
   {
     icon: (
@@ -149,7 +149,7 @@ export function Contact() {
                 ))}
               </div>
               <p className="text-sm text-zinc-600 dark:text-zinc-400">
-                <span className="font-semibold text-zinc-900 dark:text-white">12,000+</span> teams trust SaaSify
+                <span className="font-semibold text-zinc-900 dark:text-white">12,000+</span> teams trust SaaSfolio
               </p>
             </div>
           </motion.div>

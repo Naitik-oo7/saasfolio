@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SaaSify — Modern SaaS Platform",
+  title: "SaaSfolio — Modern SaaS Platform",
   description: "The all-in-one SaaS solution for your business",
 };
 

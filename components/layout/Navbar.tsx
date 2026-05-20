@@ -66,12 +66,12 @@ export function Navbar() {
         <a
           href="#home"
           className="flex items-center gap-2.5 font-black text-zinc-900 dark:text-white"
-          aria-label="SaaSify home"
+          aria-label="SaaSfolio home"
         >
           <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 to-violet-600 shadow-sm">
             <Zap size={14} className="text-white" />
           </span>
-          <span className="text-[17px] tracking-tight">SaaSify</span>
+          <span className="text-[17px] tracking-tight">SaaSfolio</span>
         </a>
 
         {/* Desktop nav */}

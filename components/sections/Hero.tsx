@@ -149,7 +149,7 @@ export function Hero() {
               variants={fadeUp}
               className="mt-7 max-w-lg text-lg leading-8 text-zinc-500 dark:text-zinc-400"
             >
-              SaaSify gives your team the infrastructure, analytics, and
+              SaaSfolio gives your team the infrastructure, analytics, and
               collaboration tools to go from idea to production — without the
               operational overhead.
             </motion.p>
